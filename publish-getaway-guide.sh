@@ -7,7 +7,7 @@ set -euo pipefail
 APP_DIR="$HOME/claude/pocket-guide"
 REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
 APP_ID="com.sovereignedge.pocketguide"
-SOURCE_REPO="frenchtoastbig7-ux/pocket-guide"
+SOURCE_REPO="frenchtoastbig7-ux/getaway-guide"
 
 export JAVA_HOME=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home
 export ANDROID_HOME=/opt/homebrew/share/android-commandlinetools
