@@ -1,0 +1,30 @@
+Categories:
+  - Games
+License: Apache-2.0
+AuthorName: Sovereign Edge Inc.
+SourceCode: https://github.com/frenchtoastbig7-ux/pocket-guide
+IssueTracker: https://github.com/frenchtoastbig7-ux/pocket-guide/issues
+
+Name: Getaway Guide
+Summary: Unofficial companion guide for Grand Theft Auto VI
+Description: |-
+  Getaway Guide is an unofficial player companion for Grand Theft Auto VI. It works on its own, offline, with a guide built in.
+
+  * A map of Leonida as the home screen: tap a region to zoom in, pinch for detail, and see missions, robberies, activities, collectibles and more marked where they happen
+  * Walkthroughs for the story missions and illegal operations, each with a sketch map of the route and a step-by-step play mode
+  * Playthroughs: set how you want to play and the build you are going for, and the advice in each walkthrough changes to suit it
+  * A Now tab that follows your progress, shows what is next and suggests things nearby, plus a journal of what you have done
+  * Reference pages on stats, Criminal Profiles, weapons, vehicles and more
+  * Your own notes and map pins, kept through guide updates
+
+  The guide was pieced together from published write-ups and is marked where it could not be cross-checked, so parts of it may not match your game. Everything is stored on the phone.
+
+  AI is optional. You can open a question in Claude, ChatGPT or Gemini with your own account, or add your own Claude API key for extra pages. The app does nothing online unless you use these.
+
+  Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive. Grand Theft Auto is their trademark. No game art or map art is included.
+
+AntiFeatures:
+  NonFreeNet:
+    en-US: Optional AI features open Claude, ChatGPT or Gemini, or send your question to Anthropic's Claude API with your own key. The guide itself works offline.
+
+AutoName: Getaway Guide
