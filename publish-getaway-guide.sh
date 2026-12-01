@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Builds a signed Getaway Guide release, adds it to this F-Droid repo, signs the index, and publishes to GitHub Pages.
 # Also attaches the APK and its checksum to a GitHub Release on the source repo. Same flow as publish-pocket-coach.sh.
-# The app's folder, repo and app id still carry its first name, Pocket Guide.
+# The app id and package still carry its first name, Pocket Guide.
 set -euo pipefail
 
 APP_DIR="$HOME/claude/getaway-guide"
