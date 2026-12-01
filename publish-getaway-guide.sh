@@ -4,7 +4,7 @@
 # The app's folder, repo and app id still carry its first name, Pocket Guide.
 set -euo pipefail
 
-APP_DIR="$HOME/claude/pocket-guide"
+APP_DIR="$HOME/claude/getaway-guide"
 REPO_DIR="$(cd "$(dirname "$0")" && pwd)"
 APP_ID="com.sovereignedge.pocketguide"
 SOURCE_REPO="frenchtoastbig7-ux/getaway-guide"
