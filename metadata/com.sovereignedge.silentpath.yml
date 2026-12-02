@@ -1,0 +1,30 @@
+Categories:
+  - Games
+License: Apache-2.0
+AuthorName: Sovereign Edge Inc.
+SourceCode: https://github.com/frenchtoastbig7-ux/silent-path
+IssueTracker: https://github.com/frenchtoastbig7-ux/silent-path/issues
+
+Name: Silent Path
+Summary: Unofficial companion guide for Project DeepWeb
+Description: |-
+  Silent Path is an unofficial player companion for Project DeepWeb. It works on its own, offline, with a guide built in.
+
+  * A map of the game's network as the home screen: every site, FTP server, file and program drawn level by level, with what leads where. Places you have found light up; with the path ahead hidden, the ones you have not reached stay unnamed
+  * Exact addresses, ready to copy
+  * The main path step by step, from the tutorial to the four endings, and a Now tab that shows the next step and side places worth opening in your level
+  * Puzzles that open as a nudge, then a hint, then the answer, one tap at a time
+  * Pages for the game's disturbing sites are written neutrally, say only what you need to move on, and sit behind a content warning
+  * Playthroughs with your own notes and a journal, kept through guide updates
+
+  The guide was written from a playthrough and public guides and is marked where it could not be cross-checked, so parts of it may not match your game. Everything is stored on the phone.
+
+  AI is optional. You can open a question in Claude, ChatGPT or Gemini with your own account, or add your own Claude API key for extra pages. Steam sync is optional too and reads a public Steam profile. The app does nothing online unless you use these.
+
+  Not affiliated with, endorsed by or sponsored by NightCat Studios. No game art is included.
+
+AntiFeatures:
+  NonFreeNet:
+    en-US: Optional AI features open Claude, ChatGPT or Gemini, or send your question to Anthropic's Claude API with your own key; optional Steam sync reads steamcommunity.com. The guide itself works offline.
+
+AutoName: Silent Path
