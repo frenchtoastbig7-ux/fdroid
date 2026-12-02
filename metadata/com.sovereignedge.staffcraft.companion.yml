@@ -1,0 +1,22 @@
+Categories:
+  - Office
+License: LicenseRef-Proprietary
+AuthorName: Sovereign Edge Inc.
+
+Name: Staffcraft
+Summary: "Phone companion for your Staffcraft server: approvals, inbox, staff"
+Description: |-
+  Staffcraft runs small online businesses with a staff of AI agents: a Chief of Staff and sections S1 to S9. This companion puts the operator's side of it on your phone.
+
+  * Approve or reject what your staff propose. Spending, outward messages and price changes ask for your fingerprint or screen lock first
+  * Answer your staff's questions and decisions in the inbox
+  * Each business at a glance: API and purchase budgets, revenue, who is working
+  * Talk to any section or the Chief of Staff, or call a staff meeting and swipe through the briefing slides and charts
+  * Pause or resume all staff
+  * Alerts for new approvals and inbox items, checked every 15 minutes with no Google services
+
+  It talks only to your own Staffcraft server, over your Tailscale network. There is no account and no token: the server lets in only your Tailscale identity. Budgets, auto-approve rules, the licence and the API key stay in the desktop app.
+
+  Requires a Staffcraft server and Tailscale on the phone.
+
+AutoName: Staffcraft
