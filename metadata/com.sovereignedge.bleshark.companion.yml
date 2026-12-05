@@ -1,0 +1,32 @@
+Categories:
+  - Security
+License: MIT
+AuthorName: Sovereign Edge Inc.
+
+Name: BLEShark
+Summary: "Phone companion for the BLEShark Nano recon console"
+Description: |-
+  A phone companion for the BLEShark Nano (InfiShark ESP32-C3) recon console. It
+  connects to the desktop bridge running on the Mac that holds your backups and
+  puts your recon intelligence on your phone.
+
+  * Overview of what you have collected: WiFi networks, BLE devices, unique
+    targets, captured handshakes and syncs
+  * Targets aggregated across every sync, with vendor, device type, first and
+    last seen, and signal strength
+  * WiFi and BLE scan tables with vendor and decoded BLE services
+  * Handshake captures analysed with tshark: PMKID, complete-handshake and
+    crackable status, per capture
+  * Security analysis: open, deprecated, mixed-WPA, evil-twin and WPA3 findings,
+    channel occupancy, and BSSID clustering into physical access points
+  * Read generated Markdown reports, and trigger a device sync or a fresh report
+    remotely
+
+  It talks only to your own bridge, over your Tailscale network or local Wi-Fi,
+  with a pairing token. Flashing firmware and editing the device's settings stay
+  on the desktop, where the device is plugged in.
+
+  For authorized security assessment only. Requires the BLEShark bridge running
+  on your computer.
+
+AutoName: BLEShark
