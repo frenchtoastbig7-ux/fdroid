@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Builds a signed Getaway Guide release, adds it to this F-Droid repo, signs the index, and publishes to GitHub Pages.
 # Also attaches the APK and its checksum to a GitHub Release on the source repo. Same flow as publish-pocket-coach.sh.
-# The app id and package still carry its first name, Pocket Guide.
+# The app id still carries its first name, Pocket Guide.
 set -euo pipefail
 
 APP_DIR="$HOME/claude/getaway-guide"
@@ -23,7 +23,7 @@ fi
 (cd "$APP_DIR" && ./gradlew :app:testDebugUnitTest :app:assembleRelease -q)
 APK="$APP_DIR/app/build/outputs/apk/release/app-release.apk"
 if [[ ! -f "$APK" ]] || ! apksigner verify "$APK" >/dev/null 2>&1; then
-  echo "No signed release APK. Add the pocketguide.* signing properties to ~/.gradle/gradle.properties." >&2
+  echo "No signed release APK. Add the getawayguide.* signing properties to ~/.gradle/gradle.properties." >&2
   exit 1
 fi
 
